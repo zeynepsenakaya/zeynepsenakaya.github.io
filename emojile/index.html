@@ -7,7 +7,7 @@
 <meta name="description" content="Emojilerden Türkçe deyim, atasözü, film, dizi, ünlü ve yemek tahmin ettiğin kelime oyunu. Gizlilik politikası ve destek.">
 <meta name="apple-itunes-app" content="app-id=6841588484">
 <meta property="og:title" content="Emojile: Kelime Bulmaca">
-<meta property="og:description" content="Emojilere bak, cevabı bul. 20 şehir, 200 bulmaca, her gün yeni bir bulmaca.">
+<meta property="og:description" content="Emojilere bak, cevabı bul. 28 şehir, 280 bulmaca, her gün yeni bir bulmaca ve arkadaşınla canlı düello.">
 <meta property="og:image" content="https://zeynepsenakaya.me/emojile/icon.png">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -84,7 +84,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding-bottom:calc
 
 <main class="wrap">
   <div class="shots" aria-label="Ekran görüntüleri">
-    <img src="ekran-1.jpg" alt="Harita: Türkiye turunda 20 şehir" width="480" height="1043" loading="lazy">
+    <img src="ekran-1.jpg" alt="Harita: Türkiye turunda şehirler" width="480" height="1043" loading="lazy">
     <img src="ekran-2.jpg" alt="Bölüm ekranı: emojilerden cevabı bul" width="480" height="1043" loading="lazy">
     <img src="ekran-3.jpg" alt="Kazanma ekranı ve altın ödülü" width="480" height="1043" loading="lazy">
     <img src="ekran-4.jpg" alt="Günün bulmacası ve seri" width="480" height="1043" loading="lazy">
@@ -93,36 +93,50 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding-bottom:calc
   <section id="oyun" aria-labelledby="o-baslik">
     <h2 id="o-baslik">Oyun</h2>
     <div class="features">
-      <div><b>Türkiye turu</b>İstanbul'dan Van'a 20 şehir, 200 bulmaca.</div>
+      <div><b>Türkiye turu</b>İstanbul'dan Hakkari'ye 28 şehir, 280 bulmaca.</div>
       <div><b>Günün bulmacası</b>Herkes aynı gün aynı bulmacayı çözer. Serini koru.</div>
       <div><b>Metroda oyna</b>Bir bölüm 30 saniye, internetsiz çalışır.</div>
-      <div><b>Hesap yok</b>Kayıt yok, giriş yok. Aç ve oyna.</div>
+      <div><b>Düello</b>Arkadaşını kodla çağır, aynı soruyu aynı anda çözün.</div>
     </div>
   </section>
 
   <section id="gizlilik" aria-labelledby="g-baslik">
     <h2 id="g-baslik">Gizlilik politikası</h2>
-    <p class="meta">Yürürlük tarihi: 1 Aralık 2026</p>
+    <p class="meta">Yürürlük tarihi: 10 Aralık 2026</p>
 
     <h3>Kısaca</h3>
     <ul>
-      <li>Emojile'de hesap yok. Adını, e-postanı ya da telefon numaranı istemiyoruz.</li>
-      <li>Oyun ilerlemen (altınların, çözdüğün bölümler, serin, ayarların) sadece telefonunda saklanır. Bize gönderilmez.</li>
-      <li>Oyun ücretsizdir ve reklam gösterir. Reklamları Google AdMob sağlar. AdMob, reklam göstermek için bazı cihaz verilerini toplar (aşağıda).</li>
+      <li>Adını, e-postanı ya da telefon numaranı istemiyoruz. Kayıt ya da giriş ekranı yok.</li>
+      <li>Oyun, altınlarını ve düellolarını hileye karşı korumak için senin adına <strong>isimsiz (anonim) bir hesap</strong> açar. Bu hesap sadece rastgele bir numaradan oluşur.</li>
+      <li>Düello oynamak istersen bir <strong>kullanıcı adı</strong> seçersin. Rakibin bu adı görür.</li>
+      <li>Hesabını istediğin zaman oyunun içinden silebilirsin.</li>
+      <li>Oyun ücretsizdir ve reklam gösterir. Reklamları Google AdMob sağlar.</li>
     </ul>
 
     <h3>Bizim topladığımız veriler</h3>
-    <p>Hiçbiri. Emojile'nin kendi sunucusu yoktur. Oyun verilerin cihazında kalır. Uygulamayı silersen bu veriler de silinir.</p>
+    <p>Emojile'nin sunucusu <a href="https://supabase.com" rel="noopener">Supabase</a> adlı bulut hizmetinde çalışır. Orada şunlar saklanır:</p>
+    <ul>
+      <li><strong>Anonim hesap numarası:</strong> Oyun ilk açıldığında oluşturulan rastgele bir kimlik. Adınla, e-postanla ya da telefon numaranla bağlantısı yoktur.</li>
+      <li><strong>Kullanıcı adı:</strong> Sadece düello için seçersen.</li>
+      <li><strong>Altın hareketleri:</strong> Hangi bölümü çözdüğün ya da ödül aldığın, ne kadar altın kazandığın veya harcadığın. Bunlar altınların doğru hesaplansın ve hile yapılamasın diye tutulur.</li>
+      <li><strong>Oyun ilerlemenin bir kopyası:</strong> Çözdüğün bölümler, serin ve benzeri oyun bilgileri.</li>
+      <li><strong>Düello bilgileri:</strong> Düello kodları, rakibin, verdiğin cevaplar, çözme süreleri, kullandığın ipuçları ve sonuçlar.</li>
+    </ul>
+    <p>Sunucuya bağlanırken, her internet bağlantısında olduğu gibi, IP adresin hizmet sağlayıcının kayıtlarına kısa süreliğine düşebilir. Bu bilgiyi reklam ya da takip için kullanmıyoruz.</p>
+    <p>Bu verileri sadece oyunu çalıştırmak için kullanırız: altınlarını saklamak, düelloları oynatmak, hileyi önlemek. Satmayız, reklam için kullanmayız, başkalarıyla paylaşmayız. Sunucularımız Türkiye dışında olabilir.</p>
+
+    <h3>Hesabını silmek</h3>
+    <p>Oyunda <em>Ayarlar → Hesabımı sil</em> ile hesabını istediğin zaman silebilirsin. Silince kullanıcı adın, ilerleme kopyan ve hesabın hemen silinir. Süren bir düello varsa sona erer. Altın ve düello kayıtları muhasebe tutarlılığı için kalır ama artık hiçbir hesaba bağlı değildir, kime ait oldukları bilinemez.</p>
 
     <h3>Reklamlar (Google AdMob)</h3>
-    <p>İpucu için altın kazanmak istediğinde ödüllü reklam izleyebilirsin. Bu reklamlar Google AdMob tarafından gösterilir. AdMob şu verileri toplayabilir:</p>
+    <p>İpucu için altın kazanmak istediğinde ödüllü reklam izleyebilirsin. Bazı düellolardan sonra kısa bir reklam da gösterilebilir. Bu reklamlar Google AdMob tarafından gösterilir. AdMob şu verileri toplayabilir:</p>
     <ul>
       <li>Cihaz tanımlayıcıları (izin verirsen reklam kimliği / IDFA)</li>
       <li>IP adresi ve buna dayalı yaklaşık konum</li>
       <li>Reklamlarla etkileşim (görüntüleme, tıklama)</li>
       <li>Uygulamanın çökmesi ve performansıyla ilgili tanı verileri</li>
     </ul>
-    <p>Bu veriler reklam göstermek, reklamların performansını ölçmek ve dolandırıcılığı önlemek için kullanılır. Google'ın verileri nasıl kullandığını <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google'ın iş ortağı siteleri sayfasında</a> okuyabilirsin.</p>
+    <p>Bu veriler reklam göstermek, reklamların performansını ölçmek ve dolandırıcılığı önlemek için kullanılır. Anonim hesap numaranı ya da kullanıcı adını Google'a vermiyoruz. Google'ın verileri nasıl kullandığını <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google'ın iş ortağı siteleri sayfasında</a> okuyabilirsin.</p>
 
     <h3>Kişiselleştirilmiş reklam ve izinler</h3>
     <ul>
@@ -134,13 +148,13 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding-bottom:calc
     <p>"Günün bulmacası" hatırlatmalarını açarsan, bildirimler telefonunda zamanlanır. Bunun için hiçbir veri gönderilmez. Bildirimleri oyunun Ayarlar bölümünden ya da telefonunun ayarlarından kapatabilirsin.</p>
 
     <h3>Paylaşım</h3>
-    <p>"Arkadaşına sor" ve "Sonucumu paylaş" düğmeleri telefonunun paylaşım menüsünü açar. Neyi kime göndereceğini sen seçersin. Emojile bu içeriği saklamaz.</p>
+    <p>"Arkadaşına sor", "Sonucumu paylaş" ve düello kodu paylaşma düğmeleri telefonunun paylaşım menüsünü açar. Neyi kime göndereceğini sen seçersin. Emojile bu içeriği saklamaz.</p>
 
     <h3>Çocuklar</h3>
     <p>Emojile 13 yaşından küçük çocuklara yönelik değildir ve bilerek çocuklardan kişisel veri toplamaz.</p>
 
     <h3>Hakların (KVKK ve GDPR)</h3>
-    <p>Kişisel verilerinle ilgili soru ve talepler için bize yazabilirsin. Emojile kendisi kişisel veri tutmadığı için, reklamlarla ilgili verilerde Google'a da başvurabilirsin.</p>
+    <p>Verilerine erişmek, düzeltilmesini ya da silinmesini istemek için oyundaki <em>Hesabımı sil</em> seçeneğini kullanabilir ya da bize yazabilirsin. Reklamlarla ilgili verilerde Google'a da başvurabilirsin.</p>
 
     <h3>Değişiklikler</h3>
     <p>Bu politika değişirse güncel hali bu sayfada yayımlanır ve yukarıdaki tarih güncellenir.</p>
@@ -148,7 +162,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding-bottom:calc
     <h3>İletişim</h3>
     <div class="mail"><code id="mail1">fabssena@gmail.com</code><button type="button" data-copy="mail1">Kopyala</button></div>
 
-    <p class="en"><strong>English summary:</strong> Emojile has no accounts and no servers of its own. Game progress stays on your device. The app shows rewarded ads from Google AdMob, which may collect device identifiers (the advertising ID only with your App Tracking Transparency permission), IP-based approximate location, ad interactions and diagnostics to serve and measure ads. Daily reminders are local notifications. The app is not directed to children under 13. Contact: fabssena@gmail.com.</p>
+    <p class="en"><strong>English summary:</strong> Emojile asks for no name, email or phone number. To protect coins and duels from cheating, the app creates an anonymous account (a random ID) on our server, hosted on Supabase. The server stores that ID, an optional username for duels (visible to opponents), coin transactions, a copy of game progress and duel data (codes, opponents, answers, times, hints, results). We use this data only to run the game and prevent cheating; we do not sell or share it. You can delete your account in Settings → "Hesabımı sil"; the username, progress copy and account are deleted, and coin and duel records stay without any link to you. The app shows ads from Google AdMob, which may collect device identifiers (the advertising ID only with your App Tracking Transparency permission), IP-based approximate location, ad interactions and diagnostics. Daily reminders are local notifications. The app is not directed to children under 13. Contact: fabssena@gmail.com.</p>
   </section>
 
   <section id="destek" aria-labelledby="d-baslik">
@@ -158,7 +172,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding-bottom:calc
     <p>Hatalı ya da çok zor bir bulmaca bildirirken şehri ve bölüm numarasını (örneğin "İzmir 4") yazarsan hemen buluruz.</p>
 
     <h3>Sık sorulanlar</h3>
-    <p><strong>İlerlemem kayboldu.</strong> İlerleme sadece telefonda saklanır. Uygulamayı silip yeniden yüklersen ya da telefon değiştirirsen baştan başlarsın.</p>
+    <p><strong>İlerlemem kayboldu.</strong> İlerleme telefonunda saklanır. Uygulamayı silip yeniden yüklersen ya da telefon değiştirirsen yeni bir anonim hesap açılır ve baştan başlarsın.</p>
     <p><strong>Ses çalmıyor.</strong> Telefon sessiz moddayken oyun ses çıkarmaz. Oyunun içinde de haritadaki hoparlör düğmesinden sesi açıp kapatabilirsin.</p>
     <p><strong>Titreşim hissetmiyorum.</strong> iPhone'da Düşük Güç Modu açıkken ya da <em>Ayarlar → Sesler ve Dokunuş → Sistem Dokunuşları</em> kapalıyken titreşim çalışmaz.</p>
     <p><strong>Reklamı izledim ama altın gelmedi.</strong> Altın, reklam sonuna kadar izlenince verilir. Reklam yarıda kapanırsa ödül gelmez. Reklam için internet bağlantısı gerekir.</p>
