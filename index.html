@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SenaSoft: İşletmenize ve size özel yazılım</title>
+<meta name="description" content="SenaSoft: avukatlar, emlakçılar, işletmeler ve bireyler için özel web sitesi, mobil uygulama ve yazılım. Fikrinizi anlatın, birlikte hayata geçirelim.">
+<meta property="og:title" content="SenaSoft: İşletmenize ve size özel yazılım">
+<meta property="og:description" content="Web sitesi, mobil uygulama ve işletmeye özel yazılım. Avukat, emlakçı, işletme ya da kişisel proje fark etmez.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#15123a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2315123a'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23ff7a45'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Rubik:wght@400;500;600&display=swap">
+<style>
+:root{
+  --night:#15123a; --night-2:#211d55; --paper:#fbf8f3; --card:#ffffff; --ink:#1b1a24; --muted:#575566;
+  --line:#e7e2d9; --coral:#ff7a45; --coral-deep:#d9541f; --lilac:#b9b2ff; --on-night:#f4f2ff; --on-night-dim:#bdb8e6;
+  --display:"Bricolage Grotesque","Rubik",system-ui,sans-serif;
+  --body:"Rubik",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(1.8rem,4.2vw,2.6rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+.eyebrow{font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--coral-deep);margin:0 0 .6rem}
+.section{padding:88px 0}
+.section-head{max-width:640px;margin-bottom:44px}
+.section-head p{color:var(--muted);font-size:1.08rem;margin:.9rem 0 0}
+
+/* Header */
+.top{position:sticky;top:0;z-index:20;background:rgba(21,18,58,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);color:var(--on-night);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.45rem;text-decoration:none;letter-spacing:-.03em;display:flex;align-items:center;gap:8px}
+.logo b{color:var(--coral);font-weight:800}
+.logo i{font-style:normal;color:var(--lilac);font-size:1.1rem}
+.menu{display:flex;gap:26px;font-size:.95rem}
+.menu a{text-decoration:none;color:var(--on-night-dim)}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:600;text-decoration:none;border-radius:14px;padding:.85rem 1.35rem;border:0;cursor:pointer;font-family:inherit;font-size:1rem;transition:transform .15s ease,box-shadow .15s ease,background .15s}
+.btn-coral{background:var(--coral);color:#1b0f08;box-shadow:0 4px 0 var(--coral-deep)}
+.btn-coral:hover{transform:translateY(-1px)}
+.btn-coral:active{transform:translateY(2px);box-shadow:0 2px 0 var(--coral-deep)}
+.btn-ghost{background:transparent;color:var(--on-night);box-shadow:inset 0 0 0 1.5px rgba(244,242,255,.35)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--on-night)}
+.btn-sm{padding:.55rem 1rem;font-size:.92rem;border-radius:11px}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* Hero */
+.hero{background:radial-gradient(90% 70% at 85% 10%,#3a2f8f 0%,transparent 60%),radial-gradient(70% 60% at 0% 100%,#2b1f5e 0%,transparent 60%),var(--night);color:var(--on-night);padding:72px 0 96px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:.35rem .8rem;border-radius:999px;font-size:.88rem;color:var(--on-night-dim)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}
+.hero h1{font-size:clamp(2.5rem,6.4vw,4.4rem);font-weight:800;margin:1.1rem 0 0}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero .lead{font-size:1.18rem;color:var(--on-night-dim);max-width:52ch;margin:1.3rem 0 0}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:2rem;padding:0;list-style:none}
+.hero-tags li{font-size:.88rem;padding:.3rem .75rem;border-radius:9px;background:rgba(185,178,255,.12);color:var(--lilac)}
+
+/* Hero visual */
+.visual{position:relative;height:420px}
+.browser{position:absolute;inset:20px 40px auto 0;background:#fff;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden;color:var(--ink);transform:rotate(-2deg)}
+.browser .bar{display:flex;gap:6px;align-items:center;padding:10px 12px;background:#f0edf7}
+.browser .bar span{width:10px;height:10px;border-radius:50%;background:#d8d3e6}
+.browser .bar span:first-child{background:#ff8a7a}.browser .bar span:nth-child(2){background:#ffd166}.browser .bar span:nth-child(3){background:#7ed9a2}
+.browser .url{margin-left:10px;flex:1;background:#fff;border-radius:7px;font-size:.72rem;color:#8a879a;padding:3px 10px}
+.browser .page{padding:20px}
+.mock-hero{background:linear-gradient(135deg,#1f3b5c,#2e5c86);border-radius:10px;color:#fff;padding:20px}
+.mock-hero strong{font-family:var(--display);font-size:1.15rem;display:block}
+.mock-hero small{opacity:.8;font-size:.75rem}
+.mock-btn{display:inline-block;margin-top:12px;background:#ffd166;color:#1f3b5c;font-weight:600;font-size:.72rem;padding:5px 10px;border-radius:6px}
+.mock-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.mock-row div{height:64px;border-radius:9px;background:#f2f0f7;position:relative}
+.mock-row div::after{content:"";position:absolute;left:10px;right:22px;bottom:12px;height:7px;border-radius:4px;background:#dcd8e8}
+.phone{position:absolute;right:0;bottom:0;width:190px;height:360px;background:#0d0b24;border-radius:34px;padding:10px;box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 0 2px #3b3672;transform:rotate(4deg)}
+.screen{height:100%;border-radius:26px;background:var(--paper);overflow:hidden;color:var(--ink);padding:26px 14px 14px;position:relative}
+.screen::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:60px;height:16px;border-radius:10px;background:#0d0b24}
+.app-title{font-family:var(--display);font-weight:800;font-size:1rem}
+.app-sub{font-size:.68rem;color:var(--muted)}
+.listing{display:flex;gap:8px;align-items:center;background:#fff;border-radius:12px;padding:8px;margin-top:9px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.listing .thumb{width:38px;height:38px;border-radius:9px;flex:none}
+.listing b{display:block;font-size:.7rem;white-space:nowrap}
+.listing small{white-space:nowrap}
+.listing small{font-size:.62rem;color:var(--muted)}
+.listing .price{margin-left:auto;font-weight:600;font-size:.66rem;color:var(--coral-deep)}
+
+/* Services */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(27,26,36,.08)}
+.icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px}
+.icon svg{width:26px;height:26px}
+.card p{color:var(--muted);margin:.6rem 0 0;font-size:.98rem}
+.card ul{margin:.9rem 0 0;padding:0;list-style:none;font-size:.92rem}
+.card li{padding:.22rem 0 .22rem 1.3rem;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.72rem;width:8px;height:8px;border-radius:2px;background:var(--coral);transform:rotate(45deg)}
+
+/* Sectors */
+.sectors{background:#f3efe7}
+.sector-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sector{background:var(--card);border-radius:20px;padding:24px;border:1px solid var(--line)}
+.sector .emoji{font-size:2rem;line-height:1}
+.sector h3{margin-top:.8rem}
+.sector p{color:var(--muted);margin:.5rem 0 0;font-size:.96rem}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step;padding:0;margin:0;list-style:none}
+.steps li{position:relative;padding:26px;border-radius:20px;background:var(--night);color:var(--on-night)}
+.steps li::before{counter-increment:step;content:"0" counter(step);font-family:var(--display);font-weight:800;font-size:2.4rem;color:var(--coral);display:block;line-height:1;margin-bottom:14px}
+.steps p{color:var(--on-night-dim);margin:.5rem 0 0;font-size:.96rem}
+
+/* Work */
+.work{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:40px}
+.work-app{display:flex;gap:18px;align-items:center}
+.work-app img{width:84px;height:84px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)}
+.work p{color:var(--muted)}
+.shots{display:flex;gap:12px;justify-content:center}
+.shots img{width:31%;max-width:150px;border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.18);aspect-ratio:9/19.5;object-fit:cover;background:#eee}
+.shots img:nth-child(2){transform:translateY(-14px)}
+.link-arrow{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--coral-deep);text-decoration:none;margin-top:.6rem}
+.link-arrow:hover{text-decoration:underline}
+
+/* Why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.why div{border-top:3px solid var(--ink);padding-top:18px}
+.why p{color:var(--muted);margin:.5rem 0 0}
+
+/* FAQ */
+.faq{max-width:780px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--display);font-size:1.5rem;line-height:1;color:var(--coral-deep);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin:.7rem 0 0}
+
+/* Contact */
+.contact{background:var(--night);color:var(--on-night);border-radius:32px;padding:56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,69,.28),transparent 70%);top:-160px;left:-120px;pointer-events:none}
+.contact h2{color:#fff}
+.contact .sub{color:var(--on-night-dim);font-size:1.08rem;margin:1rem 0 1.8rem}
+.channels{display:grid;gap:12px;position:relative}
+.channel{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);text-decoration:none;transition:background .15s}
+.channel:hover{background:rgba(255,255,255,.12)}
+.channel .ci{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;flex:none}
+.channel .ci svg{width:22px;height:22px}
+.channel b{display:block;font-weight:600}
+.channel small{color:var(--on-night-dim);word-break:break-all}
+form{background:#fff;color:var(--ink);border-radius:22px;padding:28px;position:relative}
+form h3{margin-bottom:1rem}
+label{display:block;font-weight:500;font-size:.92rem;margin:0 0 .35rem}
+.field{margin-bottom:14px}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#faf8f5;border:1.5px solid var(--line);border-radius:12px;padding:.7rem .85rem;outline:none;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{border-color:var(--coral);box-shadow:0 0 0 4px rgba(255,122,69,.15)}
+textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.form-actions .btn{flex:1;min-width:180px}
+.btn-wa{background:#25d366;color:#06301a;box-shadow:0 4px 0 #1a9e4b}
+.btn-wa:active{transform:translateY(2px);box-shadow:0 2px 0 #1a9e4b}
+.btn-mail{background:var(--night);color:#fff;box-shadow:0 4px 0 #000}
+.btn-mail:active{transform:translateY(2px);box-shadow:0 2px 0 #000}
+.note{font-size:.84rem;color:var(--muted);margin:.8rem 0 0}
+
+footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+/* Floating WhatsApp */
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25);z-index:30;transition:transform .15s}
+.fab:hover{transform:scale(1.06)}
+.fab svg{width:30px;height:30px}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.card,.btn{transition:none}}
+
+[hidden]{display:none!important}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .visual{height:380px;max-width:520px;width:100%;margin:0 auto}
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .sector-grid{grid-template-columns:repeat(2,1fr)}
+  .work,.contact{grid-template-columns:1fr}
+  .menu{display:none}
+}
+@media (max-width:620px){
+  .section{padding:64px 0}
+  .hero{padding:48px 0 64px}
+  .grid-4,.steps,.sector-grid,.why,.row2{grid-template-columns:1fr}
+  .visual{height:330px}
+  .browser{right:56px}
+  .phone{width:156px;height:300px;border-radius:28px}
+  .contact{padding:28px 20px;border-radius:24px}
+  form{padding:20px}
+  .work{padding:24px;border-radius:22px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="SenaSoft ana sayfa"><i>&lt;/&gt;</i><span>Sena<b>Soft</b></span></a>
+    <nav class="menu" aria-label="Ana menü">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#kimler-icin">Kimler için</a>
+      <a href="#surec">Süreç</a>
+      <a href="#isler">İşlerimiz</a>
+      <a href="#sss">SSS</a>
+    </nav>
+    <a class="btn btn-coral btn-sm" href="#iletisim">Teklif al</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span>Yeni projeler için müsaitiz</span>
+      <h1>Fikriniz sizin,<br><em>yazılımı</em> bizden.</h1>
+      <p class="lead">Web sitesi, mobil uygulama ya da işletmenize özel bir program. Avukat, emlakçı, esnaf ya da kişisel bir projeniz olsun, ihtiyacınızı dinliyor, size özel olarak tasarlayıp yayına alıyoruz.</p>
+      <div class="hero-cta">
+        <a class="btn btn-coral" href="#iletisim">Projenizi anlatın
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#hizmetler">Neler yapıyoruz?</a>
+      </div>
+      <ul class="hero-tags" aria-label="Hizmetler">
+        <li>Web sitesi</li><li>iOS ve Android uygulama</li><li>Yönetim paneli</li><li>Randevu ve rezervasyon</li><li>Online katalog</li>
+      </ul>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <div class="browser">
+        <div class="bar"><span></span><span></span><span></span><div class="url">hukukburosu.com</div></div>
+        <div class="page">
+          <div class="mock-hero"><strong>Yılmaz Hukuk Bürosu</strong><small>Aile, ceza ve ticaret hukuku</small><br><span class="mock-btn">Randevu al</span></div>
+          <div class="mock-row"><div></div><div></div><div></div></div>
+        </div>
+      </div>
+      <div class="phone">
+        <div class="screen">
+          <div class="app-title">Emlak Portföyüm</div>
+          <div class="app-sub">12 aktif ilan</div>
+          <div class="listing"><span class="thumb" style="background:linear-gradient(135deg,#ffb38a,#ff7a45)"></span><span><b>3+1 Daire</b><small>Kadıköy</small></span><span class="price">Satılık</span></div>
+          <div class="listing"><span class="thumb" style="background:linear-gradient(135deg,#b9b2ff,#6b5ce7)"></span><span><b>Bahçeli Villa</b><small>Urla</small></span><span class="price">Kiralık</span></div>
+          <div class="listing"><span class="thumb" style="background:linear-gradient(135deg,#9be7c4,#2bb673)"></span><span><b>Dükkan</b><small>Çankaya</small></span><span class="price">Satılık</span></div>
+          <div class="listing"><span class="thumb" style="background:linear-gradient(135deg,#ffe08a,#f0a500)"></span><span><b>1+1 Stüdyo</b><small>Beşiktaş</small></span><span class="price">Kiralık</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="hizmetler">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Hizmetler</p>
+      <h2>Hazır şablon değil, size göre yazılım.</h2>
+      <p>Her işin ihtiyacı farklı. Önce sizi dinliyoruz, sonra tam olarak işinize yarayacak olanı yapıyoruz.</p>
+    </div>
+    <div class="grid-4">
+      <article class="card reveal">
+        <div class="icon" style="background:#fff0e9;color:var(--coral-deep)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div>
+        <h3>Web sitesi</h3>
+        <p>Kurumsal tanıtım sitesi, kişisel site, portföy ya da online katalog.</p>
+        <ul><li>Telefonda kusursuz görünüm</li><li>Google'da bulunabilir yapı</li><li>WhatsApp ve harita entegrasyonu</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon" style="background:#eeecff;color:#5446d6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+        <h3>Mobil uygulama</h3>
+        <p>iPhone ve Android için uygulama, App Store ve Google Play'e yüklenmesi dahil.</p>
+        <ul><li>iOS ve Android</li><li>Bildirim, üyelik, ödeme</li><li>Mağaza yayın süreci</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon" style="background:#e7f7ef;color:#1a8f55"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></div>
+        <h3>İşletmeye özel yazılım</h3>
+        <p>Müşteri takibi, randevu, stok, sipariş ya da personel. Excel'den kurtulun.</p>
+        <ul><li>Yönetim paneli</li><li>Müşteri ve randevu takibi</li><li>Raporlar ve otomasyon</li></ul>
+      </article>
+      <article class="card reveal">
+        <div class="icon" style="background:#fff6dc;color:#a87700"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div>
+        <h3>Kişiye özel proje</h3>
+        <p>Aklınızdaki uygulama fikri, bir oyun ya da kendi işiniz için küçük bir araç.</p>
+        <ul><li>Fikirden ürüne</li><li>Tasarım + yazılım</li><li>Yayın sonrası destek</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section sectors" id="kimler-icin">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Kimler için</p>
+      <h2>Sektörünüz ne olursa olsun.</h2>
+      <p>En çok çalıştığımız alanlardan birkaçı. Sizinki listede yoksa da sorun değil, yazın konuşalım.</p>
+    </div>
+    <div class="sector-grid">
+      <div class="sector reveal"><div class="emoji" aria-hidden="true">⚖️</div><h3>Avukatlar ve hukuk büroları</h3><p>Güven veren büro sitesi, online randevu, dava ve müvekkil takip paneli.</p></div>
+      <div class="sector reveal"><div class="emoji" aria-hidden="true">🏠</div><h3>Emlakçılar</h3><p>İlan sitesi, portföy uygulaması, filtreli arama ve tek tıkla WhatsApp'tan bilgi alma.</p></div>
+      <div class="sector reveal"><div class="emoji" aria-hidden="true">🍽️</div><h3>Restoran ve kafeler</h3><p>QR menü, online sipariş, rezervasyon ve sadakat sistemi.</p></div>
+      <div class="sector reveal"><div class="emoji" aria-hidden="true">🩺</div><h3>Klinik ve güzellik salonları</h3><p>Randevu sistemi, hatırlatma mesajları ve hizmet tanıtım sayfaları.</p></div>
+      <div class="sector reveal"><div class="emoji" aria-hidden="true">🛍️</div><h3>Mağaza ve esnaf</h3><p>Online katalog, stok ve sipariş takibi, müşteri listesi.</p></div>
+      <div class="sector reveal"><div class="emoji" aria-hidden="true">💡</div><h3>Bireysel girişimler</h3><p>Kişisel site, portföy, ilk mobil uygulamanız ya da yeni bir iş fikri.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="surec">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Nasıl çalışıyoruz</p>
+      <h2>Dört adımda yayında.</h2>
+      <p>Teknik bilgi gerekmez. Siz ne istediğinizi anlatın, gerisini adım adım birlikte ilerletelim.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><h3>Tanışalım</h3><p>Ne yaptığınızı, neye ihtiyacınız olduğunu konuşuruz. Ücretsiz ön görüşme.</p></li>
+      <li class="reveal"><h3>Teklif ve plan</h3><p>Net kapsam, süre ve fiyat. Sürpriz yok.</p></li>
+      <li class="reveal"><h3>Tasarım ve yazılım</h3><p>Ara ara size gösteririz, geri bildiriminize göre şekillendiririz.</p></li>
+      <li class="reveal"><h3>Yayın ve destek</h3><p>Sitenizi ya da uygulamanızı yayına alırız, sonrasında da yanınızdayız.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="isler" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">İşlerimiz</p>
+      <h2>Yayında olan bir uygulama.</h2>
+    </div>
+    <div class="work reveal">
+      <div>
+        <div class="work-app">
+          <img src="emojile/icon.png" alt="Emojile uygulama simgesi" width="84" height="84">
+          <div><h3>Emojile: Kelime Bulmaca</h3><p style="margin:.3rem 0 0">iOS mobil oyun · App Store'da</p></div>
+        </div>
+        <p>Emojilerden Türkçe deyim, atasözü, film ve dizi tahmin edilen kelime oyunu. Baştan sona tasarlandı, yazıldı ve App Store'da yayınlandı: anonim hesap sistemi, arkadaşla canlı düello, günlük bulmaca, reklam entegrasyonu ve sunucu altyapısı dahil.</p>
+        <a class="link-arrow" href="emojile/">Uygulamayı incele <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="shots">
+        <img src="emojile/ekran-1.jpg" alt="Emojile ekran görüntüsü 1" loading="lazy">
+        <img src="emojile/ekran-2.jpg" alt="Emojile ekran görüntüsü 2" loading="lazy">
+        <img src="emojile/ekran-3.jpg" alt="Emojile ekran görüntüsü 3" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Neden SenaSoft</p>
+      <h2>Ajans karmaşası yok, doğrudan iletişim.</h2>
+    </div>
+    <div class="why">
+      <div class="reveal"><h3>Tek muhatap</h3><p>Projenizi yapan kişiyle doğrudan konuşursunuz. Mesajınız aracılarda kaybolmaz.</p></div>
+      <div class="reveal"><h3>Uygun ve şeffaf fiyat</h3><p>İhtiyacınız kadarını yaparız. Başlamadan önce ne ödeyeceğinizi bilirsiniz.</p></div>
+      <div class="reveal"><h3>Yayın sonrası destek</h3><p>Site ya da uygulama yayına alınınca iş bitmez. Güncelleme ve sorunlarda yanınızdayız.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section sectors" id="sss">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Sık sorulan sorular</p>
+      <h2>Aklınıza takılanlar.</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Bir web sitesi ne kadar sürede hazır olur?</summary><p>Tanıtım sitesi genelde 1-2 hafta içinde yayına alınır. Mobil uygulama ve özel yazılımlarda süre kapsama göre değişir; ilk görüşmede size net bir takvim veririz.</p></details>
+      <details><summary>Fiyatlar ne kadar?</summary><p>Fiyat tamamen ihtiyacınıza göre belirlenir. Projenizi kısaca anlatın, size ücretsiz ve bağlayıcı olmayan bir teklif gönderelim.</p></details>
+      <details><summary>Teknik bilgim yok, sorun olur mu?</summary><p>Hiç olmaz. Siz işinizi anlatın, teknik kısmı biz düşünürüz. Her adımı sade bir dille açıklarız.</p></details>
+      <details><summary>Alan adı (domain) ve hosting işini de yapıyor musunuz?</summary><p>Evet. Alan adı alımı, sunucu, e-posta kurulumu ve yayına alma dahil tüm süreci sizin adınıza yürütebiliriz.</p></details>
+      <details><summary>Sonradan değişiklik yaptırabilir miyim?</summary><p>Elbette. Yayın sonrası güncelleme ve bakım desteği sunuyoruz. İsterseniz içerikleri kendiniz düzenleyebileceğiniz bir panel de kurarız.</p></details>
+      <details><summary>Uygulamayı App Store ve Google Play'e siz mi yüklüyorsunuz?</summary><p>Evet, mağaza hesaplarının açılmasından uygulamanın onaydan geçmesine kadar yanınızdayız.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="iletisim">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow" style="color:var(--coral)">İletişim</p>
+        <h2>Projenizi konuşalım.</h2>
+        <p class="sub">Aklınızdaki fikri birkaç cümleyle yazmanız yeterli. En kısa sürede dönüş yapıyoruz.</p>
+        <div class="channels" id="channels"></div>
+      </div>
+      <form id="teklif" novalidate>
+        <h3>Ücretsiz teklif alın</h3>
+        <div class="row2">
+          <div class="field"><label for="f-ad">Adınız</label><input id="f-ad" name="ad" autocomplete="name" required></div>
+          <div class="field"><label for="f-tel">Telefon <span style="color:var(--muted);font-weight:400">(isteğe bağlı)</span></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label for="f-tur">Ne istiyorsunuz?</label>
+            <select id="f-tur" name="tur">
+              <option>Web sitesi</option><option>Mobil uygulama</option><option>İşletmeye özel yazılım</option><option>Kişiye özel proje</option><option>Henüz emin değilim</option>
+            </select>
+          </div>
+          <div class="field"><label for="f-sektor">Sektörünüz</label>
+            <select id="f-sektor" name="sektor">
+              <option>Hukuk / Avukatlık</option><option>Emlak</option><option>Restoran / Kafe</option><option>Sağlık / Güzellik</option><option>Mağaza / Esnaf</option><option>Bireysel</option><option>Diğer</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="f-mesaj">Projenizi kısaca anlatın</label><textarea id="f-mesaj" name="mesaj" placeholder="Örn: Emlak ofisim için ilanlarımı gösteren, telefonda iyi görünen bir site istiyorum." required></textarea></div>
+        <div class="form-actions">
+          <button class="btn btn-wa" type="submit" data-via="wa" id="send-wa">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.6.1a8.2 8.2 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.5-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.2 24l6.3-1.6A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg>
+            WhatsApp ile gönder
+          </button>
+          <button class="btn btn-mail" type="submit" data-via="mail" id="send-mail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            E-posta ile gönder
+          </button>
+        </div>
+        <p class="note" id="form-note">Mesajınız, WhatsApp'ta ya da e-posta uygulamanızda hazır yazılmış olarak açılır, siz gönder'e basarsınız.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yil">2026</span> SenaSoft · Zeynep Sena Kaya</span>
+    <span><a href="#hizmetler">Hizmetler</a> · <a href="#iletisim">İletişim</a> · <a href="emojile/">Emojile</a></span>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="#" aria-label="WhatsApp'tan yazın" hidden>
+  <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.6.1a8.2 8.2 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.5-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.2 24l6.3-1.6A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg>
+</a>
+
+<script>
+/* ==== İLETİŞİM BİLGİLERİ: sadece burayı düzenleyin ====
+   whatsapp: ülke koduyla, boşluksuz (örn. "905321234567"). Boş bırakılırsa WhatsApp butonları gizlenir.
+   instagram / youtube / tiktok: kullanıcı adı ya da tam link. Boş bırakılanlar görünmez. */
+const ILETISIM = {
+  whatsapp:  "",
+  email:     "fabssena@gmail.com",
+  instagram: "",
+  youtube:   "",
+  tiktok:    ""
+};
+
+(function(){
+  const $ = s => document.querySelector(s);
+  $('#yil').textContent = new Date().getFullYear();
+
+  const waNum = (ILETISIM.whatsapp || '').replace(/\D/g,'');
+  const waLink = t => 'https://wa.me/' + waNum + (t ? '?text=' + encodeURIComponent(t) : '');
+  const social = (v, base) => !v ? '' : (/^https?:/.test(v) ? v : base + v.replace(/^@/,''));
+
+  const icons = {
+    wa:'<svg viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.6.1a8.2 8.2 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.5-.4zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.9L.2 24l6.3-1.6A11.8 11.8 0 0 0 24 12a11.7 11.7 0 0 0-3.6-8.4z"/></svg>',
+    mail:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+    ig:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>',
+    yt:'<svg viewBox="0 0 24 24" fill="#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>',
+    tt:'<svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.2v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.6a5.8 5.8 0 1 0 5 5.8V9a7.4 7.4 0 0 0 4.3 1.4V7.2a4.3 4.3 0 0 1-3.2-1.4z"/></svg>'
+  };
+  const items = [];
+  if (waNum) items.push({href:waLink('Merhaba, SenaSoft sitesinden yazıyorum.'), icon:icons.wa, bg:'#25d366', t:'WhatsApp', s:'Hemen yazın, hızlı dönüş'});
+  if (ILETISIM.email) items.push({href:'mailto:'+ILETISIM.email, icon:icons.mail, bg:'var(--coral-deep)', t:'E-posta', s:ILETISIM.email});
+  const ig = social(ILETISIM.instagram,'https://instagram.com/');
+  if (ig) items.push({href:ig, icon:icons.ig, bg:'linear-gradient(135deg,#f9a825,#e1306c,#7b3fe4)', t:'Instagram', s:'Çalışmalarımızı takip edin'});
+  const yt = social(ILETISIM.youtube,'https://youtube.com/@');
+  if (yt) items.push({href:yt, icon:icons.yt, bg:'#ff0000', t:'YouTube', s:'Videolarımız'});
+  const tt = social(ILETISIM.tiktok,'https://tiktok.com/@');
+  if (tt) items.push({href:tt, icon:icons.tt, bg:'#111', t:'TikTok', s:'Videolarımız'});
+
+  const box = $('#channels');
+  items.forEach(i => {
+    const a = document.createElement('a');
+    a.className = 'channel'; a.href = i.href;
+    if (/^https?:/.test(i.href)) { a.target = '_blank'; a.rel = 'noopener'; }
+    a.innerHTML = '<span class="ci" style="background:'+i.bg+'">'+i.icon+'</span><span><b></b><small></small></span>';
+    a.querySelector('b').textContent = i.t; a.querySelector('small').textContent = i.s;
+    box.appendChild(a);
+  });
+
+  if (waNum) { const f = $('#fab'); f.href = waLink('Merhaba, SenaSoft sitesinden yazıyorum.'); f.target = '_blank'; f.rel = 'noopener'; f.hidden = false; }
+  else { $('#send-wa').hidden = true; $('#form-note').textContent = 'Mesajınız e-posta uygulamanızda hazır yazılmış olarak açılır, siz gönder\'e basarsınız.'; }
+  if (!ILETISIM.email) $('#send-mail').hidden = true;
+
+  const form = $('#teklif');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const ad = $('#f-ad'), mesaj = $('#f-mesaj');
+    for (const el of [ad, mesaj]) {
+      if (!el.value.trim()) { el.focus(); el.setCustomValidity('Lütfen bu alanı doldurun'); el.reportValidity(); el.addEventListener('input', () => el.setCustomValidity(''), {once:true}); return; }
+    }
+    const tel = $('#f-tel').value.trim();
+    const text = 'Merhaba SenaSoft,\n\n' +
+      'Ad: ' + ad.value.trim() + '\n' + (tel ? 'Telefon: ' + tel + '\n' : '') +
+      'İstek: ' + $('#f-tur').value + '\nSektör: ' + $('#f-sektor').value + '\n\n' + mesaj.value.trim();
+    const via = (e.submitter && e.submitter.dataset.via) || (waNum ? 'wa' : 'mail');
+    if (via === 'wa' && waNum) window.open(waLink(text), '_blank', 'noopener');
+    else location.href = 'mailto:' + ILETISIM.email + '?subject=' + encodeURIComponent('Teklif talebi: ' + $('#f-tur').value) + '&body=' + encodeURIComponent(text);
+  });
+
+  const els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.12});
+    els.forEach(el => io.observe(el));
+  } else els.forEach(el => el.classList.add('in'));
+})();
+</script>
+</body>
+</html>
