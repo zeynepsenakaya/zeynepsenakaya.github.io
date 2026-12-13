@@ -449,8 +449,8 @@ footer a:hover{text-decoration:underline}
    instagram / youtube / tiktok: kullanıcı adı ya da tam link. Boş bırakılanlar görünmez. */
 const ILETISIM = {
   whatsapp:  "",
-  email:     "fabssena@gmail.com",
-  instagram: "",
+  email:     "senasoftyazilim@gmail.com",
+  instagram: "zeynepsenadaily",
   youtube:   "",
   tiktok:    ""
 };
@@ -474,7 +474,7 @@ const ILETISIM = {
   if (waNum) items.push({href:waLink('Merhaba, SenaSoft sitesinden yazıyorum.'), icon:icons.wa, bg:'#25d366', t:'WhatsApp', s:'Hemen yazın, hızlı dönüş'});
   if (ILETISIM.email) items.push({href:'mailto:'+ILETISIM.email, icon:icons.mail, bg:'var(--coral-deep)', t:'E-posta', s:ILETISIM.email});
   const ig = social(ILETISIM.instagram,'https://instagram.com/');
-  if (ig) items.push({href:ig, icon:icons.ig, bg:'linear-gradient(135deg,#f9a825,#e1306c,#7b3fe4)', t:'Instagram', s:'Çalışmalarımızı takip edin'});
+  if (ig) items.push({href:ig, icon:icons.ig, bg:'linear-gradient(135deg,#f9a825,#e1306c,#7b3fe4)', t:'Instagram', s:/^https?:/.test(ILETISIM.instagram) ? 'Çalışmalarımızı takip edin' : '@'+ILETISIM.instagram.replace(/^@/,'')});
   const yt = social(ILETISIM.youtube,'https://youtube.com/@');
   if (yt) items.push({href:yt, icon:icons.yt, bg:'#ff0000', t:'YouTube', s:'Videolarımız'});
   const tt = social(ILETISIM.tiktok,'https://tiktok.com/@');
