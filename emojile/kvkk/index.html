@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Emojile KVKK metinleri</title>
+<meta name="description" content="Emojile: Kelime Bulmaca için KVKK Aydınlatma Metni ve kişiselleştirilmiş reklamlar için Açık Rıza Metni.">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Rubik:wght@400;500;600&display=swap">
+<style>
+/* Layout: green felt hero like the game, then one readable column on ivory paper. Single look by choice. */
+:root{
+  --felt:#0e4636; --felt-hi:#16614c; --felt-deep:#082d23; --ivory:#f7f0df; --paper:#fffaf0;
+  --ink:#1d1c1a; --muted:#4f493d; --gold:#f0bd45; --gold-deep:#8a6312; --red:#c22f28; --line:#e2d6b8; --on-felt:#f5efe1; --on-felt-dim:#c9ddd3;
+  --display:"Bricolage Grotesque","Rubik",system-ui,sans-serif;
+  --body:"Rubik",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.hero{background:radial-gradient(120% 90% at 50% 0%,var(--felt-hi),var(--felt) 55%,var(--felt-deep));color:var(--on-felt);padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem);padding-bottom:2.5rem}
+.head{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.head img{width:88px;height:88px;border-radius:22px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2rem,7vw,2.8rem);line-height:1.05;margin:0;letter-spacing:-.02em}
+h1 span{color:var(--gold)}
+.tag{margin:.35rem 0 0;color:var(--on-felt-dim)}
+.lead{font-size:1.1rem;max-width:56ch;margin:1.4rem 0 0}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:1.4rem;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:600;padding:.8rem 1.2rem;border-radius:14px;box-shadow:0 4px 0 var(--gold-deep)}
+.cta:active{transform:translateY(2px);box-shadow:0 2px 0 var(--gold-deep)}
+.cta svg{width:22px;height:22px}
+nav{display:flex;gap:16px;flex-wrap:wrap;margin-top:1.1rem;font-size:.95rem}
+nav a{color:var(--on-felt)}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:1.6rem 0 .4rem;margin:0}
+.shots img{flex:0 0 auto;width:min(46%,220px);height:auto;border-radius:18px;scroll-snap-align:start;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+main{padding-block:1rem 3rem}
+section{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.25rem 1.6rem;margin-top:1.5rem;scroll-margin-top:1rem}
+h2{font-family:var(--display);font-weight:800;font-size:1.6rem;line-height:1.15;margin:0 0 .25rem;text-wrap:balance}
+h3{font-size:1.05rem;font-weight:600;margin:1.4rem 0 .35rem}
+.meta{color:var(--muted);font-size:.9rem;margin:0 0 1rem}
+p,li{max-width:65ch}
+p{margin:.4rem 0}
+ul{padding-left:1.2rem;margin:.4rem 0}
+li{margin:.25rem 0}
+a{color:var(--felt);text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:.8rem}
+.features div{background:var(--ivory);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}
+.features b{display:block;font-weight:600}
+.mail{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--ivory);border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;margin:.6rem 0}
+.mail code{font-family:var(--body);font-weight:600;font-size:1rem;user-select:all;word-break:break-all}
+.mail button{font:inherit;font-size:.85rem;font-weight:600;border:0;border-radius:8px;padding:.35rem .7rem;background:var(--felt);color:var(--on-felt);cursor:pointer}
+.en{font-size:.92rem;color:var(--muted)}
+table{width:100%;border-collapse:collapse;margin:.6rem 0;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;border-top:1px solid var(--line);padding:.55rem .5rem .55rem 0}
+th{font-weight:600}
+.tbl{overflow-x:auto}
+@media (max-width:600px){table,tbody,tr,td{display:block;width:100%}thead{display:none}tr{border-top:1px solid var(--line);padding:.6rem 0}td{border:0;padding:.15rem 0}td::before{content:attr(data-label);display:block;font-size:.8rem;font-weight:600;color:var(--gold-deep);letter-spacing:.02em}}
+.back{color:var(--on-felt);font-size:.95rem}
+footer{color:var(--muted);font-size:.85rem;text-align:center;padding-bottom:calc(2rem + env(safe-area-inset-bottom,0px))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="back" href="../#gizlilik">← Emojile gizlilik politikası</a>
+    <div class="head" style="margin-top:1rem">
+      <img src="../icon.png" alt="Emojile uygulama ikonu" width="88" height="88">
+      <div>
+        <h1>Emoji<span>le</span></h1>
+        <p class="tag">KVKK metinleri</p>
+      </div>
+    </div>
+    <nav aria-label="Bölümler"><a href="#aydinlatma">Aydınlatma Metni</a><a href="#acik-riza">Açık Rıza Metni</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="aydinlatma" aria-labelledby="a-baslik">
+    <h2 id="a-baslik">Kişisel Verilerin Korunması Kapsamında Aydınlatma Metni</h2>
+    <p class="meta">Yürürlük tarihi: 17 Aralık 2026</p>
+    <p>İşbu Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun ("KVKK") 10. maddesi ile Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca, Emojile: Kelime Bulmaca ("Uygulama") kullanıcılarının kişisel verilerinin işlenmesine ilişkin olarak veri sorumlusu sıfatıyla Zeynep Sena Kaya ("Veri Sorumlusu") tarafından hazırlanmıştır.</p>
+
+    <h3>1. Veri Sorumlusunun Kimliği</h3>
+    <p>Veri Sorumlusu: Zeynep Sena Kaya<br>E-posta: <strong>emojile.app@gmail.com</strong></p>
+
+    <h3>2. İşlenen Kişisel Verileriniz</h3>
+    <p>Uygulama kayıt veya üyelik zorunluluğu olmaksızın çalışır; ad, soyad, e-posta adresi veya telefon numarası gibi doğrudan kimliklendirici veriler tarafımızca talep edilmez. Uygulamayı kullanımınız kapsamında işlenen veriler şunlardır:</p>
+    <ul>
+      <li><strong>Kimlik ve hesap güvenliği verileri:</strong> Uygulama ilk açıldığında sistem tarafından otomatik oluşturulan rastgele ve anonim hesap kimliği (ID); düello modunu kullanmayı tercih etmeniz hâlinde belirlediğiniz kullanıcı adı (düello sırasında rakibiniz tarafından görüntülenir).</li>
+      <li><strong>Hesap koruma verileri (isteğe bağlı):</strong> Ayarlar → Hesabını koru ile hesabınızı Apple kimliğinize bağlamanız hâlinde Apple'ın ilettiği kullanıcı kimliği ve e-posta adresi ("E-postamı gizle" seçeneğinde Apple'ın oluşturduğu gizli adres).</li>
+      <li><strong>Oyun içi işlem ve ilerleme verileri:</strong> Çözdüğünüz bölümler, günlük bulmaca serileri, kazanılan ve harcanan oyun içi altın hareketleri; düello modu kapsamında oluşturulan düello kodları, rakip eşleşmeleri, verilen yanıtlar, çözüm süreleri, kullanılan ipuçları ve karşılaşma sonuçları.</li>
+      <li><strong>Cihaz ve sürüm verileri:</strong> Cihaz türü (iOS ya da Android), uygulama sürümü, işletim sistemi sürümü ile uygulamanın ilk ve son açıldığı tarih.</li>
+      <li><strong>Reklam izni kaydı (Android):</strong> Kişiselleştirilmiş reklamlara ilişkin tercihiniz (izin verildi / verilmedi), tercihin uygulama içinde nereden verildiği (ilk soru ya da Ayarlar), tarihi ve uygulama sürümü.</li>
+      <li><strong>İşlem güvenliği ve teknik veriler:</strong> Sunucu bağlantısı sırasında iletişim altyapısı gereği kısa süreliğine hizmet sağlayıcının sistem kayıtlarına düşen IP adresi.</li>
+      <li><strong>Reklam ve tanı verileri (üçüncü taraf reklam altyapısı aracılığıyla):</strong> Uygulama içi reklam gösterimini sağlayan Google AdMob altyapısı üzerinden cihaz reklam tanımlayıcıları (iOS cihazlarda Uygulama Takibi Şeffaflığı izninize bağlı olarak IDFA, Android cihazlarda Google Reklam Kimliği), IP adresine dayalı yaklaşık konum bilgisi, reklam görüntüleme/tıklama etkileşimleri ile uygulama çökme ve performans tanı verileri.</li>
+    </ul>
+    <p>Kişisel verileriniz, Uygulama'nın kullanımı sırasında elektronik ortamda, otomatik yollarla toplanır.</p>
+    <p>"Günün bulmacası" bildirimleri cihazınızda yerel olarak zamanlanır ve sunucularımıza veri iletilmez. "Arkadaşına sor", "Sonucumu paylaş" ve düello kodu paylaşım özellikleri cihazınızın yerleşik paylaşım menüsünü kullanır; paylaşılan içerikler tarafımızca saklanmaz.</p>
+
+    <h3>3. Kişisel Verilerin İşlenme Amaçları ve Hukuki Sebepleri</h3>
+    <p>Kişisel verileriniz KVKK'nın 5. maddesinde yer alan hukuki sebeplere dayanılarak aşağıdaki amaçlarla işlenir:</p>
+    <div class="tbl"><table>
+      <thead><tr><th scope="col">Veri kategorisi</th><th scope="col">İşleme amacı</th><th scope="col">Hukuki sebep (KVKK m. 5)</th></tr></thead>
+      <tbody>
+        <tr><td data-label="Veri kategorisi">Anonim hesap kimliği, kullanıcı adı, oyun ilerlemesi, altın hareketleri ve düello kayıtları</td><td data-label="İşleme amacı">Oyunun temel işlevlerinin sunulması, düello eşleşmelerinin yürütülmesi ve oyun içi bakiyenin yönetilmesi</td><td data-label="Hukuki sebep">m. 5/2-c: Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması</td></tr>
+        <tr><td data-label="Veri kategorisi">Apple ile giriş verileri (isteğe bağlı)</td><td data-label="İşleme amacı">Cihaz değiştiğinde hesabınızın ve ilerlemenizin geri yüklenmesi</td><td data-label="Hukuki sebep">m. 5/2-c: Bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması</td></tr>
+        <tr><td data-label="Veri kategorisi">Altın hareketleri, çözüm süreleri, düello kayıtları, cihaz ve sürüm verileri ile bağlantı kayıtları (IP)</td><td data-label="İşleme amacı">Hile ve manipülasyonun önlenmesi, oyun adaletinin ve bilgi güvenliğinin sağlanması, hataların giderilmesi ve kullanılan sürümlerin takibi</td><td data-label="Hukuki sebep">m. 5/2-f: İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla veri sorumlusunun meşru menfaatleri</td></tr>
+        <tr><td data-label="Veri kategorisi">Reklam tanımlayıcıları (IDFA / Google Reklam Kimliği), yaklaşık konum ve reklam etkileşim verileri</td><td data-label="İşleme amacı">Uygulamanın ücretsiz sunulabilmesi için ödüllü ve geçiş reklamlarının gösterilmesi, reklam performansının ölçülmesi ve reklam dolandırıcılığının önlenmesi</td><td data-label="Hukuki sebep">Kişiselleştirilmiş reklamlar bakımından m. 5/1: açık rızanız; kişiselleştirilmemiş reklam gösterimi ve teknik ölçümleme bakımından m. 5/2-f: meşru menfaat</td></tr>
+        <tr><td data-label="Veri kategorisi">Reklam izni kaydı (Android)</td><td data-label="İşleme amacı">Açık rızanın alındığının veya alınmadığının ispatı</td><td data-label="Hukuki sebep">m. 5/2-ç: Hukuki yükümlülüğün yerine getirilmesi ve m. 5/2-e: Bir hakkın tesisi, kullanılması veya korunması</td></tr>
+        <tr><td data-label="Veri kategorisi">Tüm ilgili veri kategorileri</td><td data-label="İşleme amacı">Yetkili kamu kurum ve kuruluşlarının taleplerinin karşılanması ve hukuki uyuşmazlıklarda ispat yükümlülüğünün yerine getirilmesi</td><td data-label="Hukuki sebep">m. 5/2-ç: Hukuki yükümlülük ve m. 5/2-e: Bir hakkın tesisi, kullanılması veya korunması</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>4. Kişisel Verilerin Aktarılması ve Yurt Dışına Aktarım</h3>
+    <p>Kişisel verileriniz üçüncü kişilere satılmaz. Verileriniz yalnızca yukarıda belirtilen amaçlarla sınırlı olmak üzere aşağıdaki alıcılara aktarılır:</p>
+    <ul>
+      <li><strong>Supabase</strong> (veritabanı ve bulut barındırma hizmeti; sunucu Almanya, Frankfurt): Uygulama'nın sunucu tarafında işlenen tüm veriler. Supabase bu verileri veri işleyen sıfatıyla adımıza işler; aramızdaki veri işleme sözleşmesi, Kişisel Verileri Koruma Kurulu tarafından ilan edilen standart sözleşmeyi (veri sorumlusundan veri işleyene) içerir (KVKK m. 9).</li>
+      <li><strong>Google LLC</strong> (Google AdMob; ABD ve diğer ülkeler): Reklam ve tanı verileri. Google bu verileri kendi gizlilik politikası çerçevesinde işler.</li>
+      <li><strong>Apple Inc.</strong> (ABD; yalnızca Apple ile giriş kullanırsanız): Giriş bilgisi Apple üzerinden gelir; hesabınızı sildiğinizde Apple'daki izninizin geri alınması için Apple'a tek kullanımlık bir kod gönderilir.</li>
+      <li>Yasal zorunluluk hâlinde yetkili kamu kurum ve kuruluşları.</li>
+    </ul>
+    <p>Hizmet sağlayıcılarının sunucularının Türkiye dışında bulunması nedeniyle kişisel verileriniz KVKK'nın 9. maddesinde öngörülen güvenceler çerçevesinde yurt dışına aktarılır.</p>
+
+    <h3>5. Kişisel Verilerin Saklanma Süresi ve Silinmesi</h3>
+    <p>Kişisel verileriniz işleme amacının gerektirdiği süre boyunca saklanır. Hesabınız, kullanıcı adınız, ilerleme kopyanız, cihaz ve sürüm verileriniz, Apple bağlantınız ve reklam izni kayıtlarınız hesabınızı silene kadar tutulur. Uygulama içindeki <em>Ayarlar → Hesabımı sil</em> adımıyla hesabınızı dilediğiniz zaman silebilirsiniz. Silme ile birlikte bu veriler derhâl silinir, Apple ile giriş kullandıysanız Apple'daki izniniz geri alınır ve devam eden bir düello varsa sonlandırılır. Altın hareketi ve düello kayıtları, sistem tutarlılığı ve hile denetimi amacıyla herhangi bir hesapla ilişkilendirilemeyecek şekilde anonim hâle getirilerek saklanır. Sunucu bağlantı kayıtları (IP adresi) hizmet sağlayıcının kısa süreli kayıtlarında, kendi saklama süresince tutulur.</p>
+
+    <h3>6. İlgili Kişinin KVKK m. 11 Kapsamındaki Hakları</h3>
+    <p>KVKK'nın 11. maddesi uyarınca Veri Sorumlusuna başvurarak; kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini isteme, KVKK m. 7 şartları çerçevesinde silinmesini veya yok edilmesini isteme, yapılan işlemlerin aktarıldığı üçüncü kişilere bildirilmesini isteme, münhasıran otomatik sistemler vasıtasıyla analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.</p>
+    <p>Başvurularınızı, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ uyarınca, hesabınızı bulabilmemiz için varsa düello kullanıcı adınızla birlikte <strong>emojile.app@gmail.com</strong> adresine e-posta ile iletebilirsiniz. Başvurularınız en geç 30 (otuz) gün içinde ücretsiz olarak sonuçlandırılır. Başvurunuzun reddedilmesi, verilen cevabı yetersiz bulmanız veya süresinde cevap verilmemesi hâllerinde Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.</p>
+  </section>
+
+  <section id="acik-riza" aria-labelledby="r-baslik">
+    <h2 id="r-baslik">Kişisel Verilerin İşlenmesine İlişkin Açık Rıza Metni</h2>
+    <p class="meta">Kişiselleştirilmiş reklamlar</p>
+    <p>Emojile: Kelime Bulmaca uygulaması kapsamında Zeynep Sena Kaya tarafından hazırlanan <a href="#aydinlatma">Kişisel Verilerin Korunması Kapsamında Aydınlatma Metni</a>'ni okudum ve anladım.</p>
+    <p>Uygulamanın ücretsiz olarak sunulabilmesi amacıyla gösterilen ödüllü reklamlar (ipucu için altın kazanma) ve düello sonrası reklamlar kapsamında; reklam iş ortağı Google AdMob tarafından cihaz reklam tanımlayıcılarımın (iOS cihazlarda Uygulama Takibi Şeffaflığı iznine tabi olarak IDFA, Android cihazlarda Google Reklam Kimliği), IP adresine dayalı yaklaşık konum bilgimin ve reklam etkileşim verilerimin kişiselleştirilmiş reklam gösterimi ve reklam performansının ölçülmesi amaçlarıyla işlenmesine ve bu amaçlarla yurt dışında bulunan Google sunucularına aktarılmasına özgür irademle açık rıza veriyorum.</p>
+    <h3>Rıza nasıl verilir ve geri alınır</h3>
+    <ul>
+      <li><strong>Android:</strong> Üçüncü bölümü çözdükten sonra Uygulama bir kez "Reklamlar sana özel olsun mu?" diye sorar. "İzin ver" seçeneği bu metindeki açık rızanız anlamına gelir; "İzin verme" seçeneğinde reklamlar kişiselleştirilmeden gösterilir. Kararınızı dilediğiniz zaman Uygulama'nın <em>Ayarlar → Sana özel reklamlar</em> anahtarından değiştirebilirsiniz. Tercihiniz, tarihi ve uygulama sürümü ispat amacıyla hesabınızı silene kadar saklanır.</li>
+      <li><strong>iOS:</strong> Rıza, Apple'ın Uygulama Takibi Şeffaflığı izniyle verilir. Kararınızı dilediğiniz zaman <em>Ayarlar → Gizlilik ve Güvenlik → Takip</em> bölümünden değiştirebilirsiniz.</li>
+    </ul>
+    <p>Açık rıza vermemeniz veya verdiğiniz rızayı geri almanız oyunu oynamanıza engel değildir; bu durumda reklamlar kişiselleştirilmemiş olarak gösterilmeye devam eder. Ayrıca Android cihazlarda <em>Ayarlar → Google → Reklamlar</em> menüsünden reklam kimliğinizi dilediğiniz zaman sıfırlayabilir veya silebilirsiniz.</p>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Zeynep Sena Kaya · Emojile</footer>
+</body>
+</html>
